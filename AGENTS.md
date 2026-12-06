@@ -1,6 +1,6 @@
 # laravel-rust-channels
 
-Community notification channels for Laravel for Rust (`laravel-rust`, pinned 0.1.x). A Cargo workspace; every crate under `crates/` is published on its own and wraps a popular Rust client crate instead of reimplementing the provider API. Web Push is the exception: it implements RFC 8291 and RFC 8292 on RustCrypto, for the reasons in the README.
+Community notification channels for Laravel for Rust (`laravel-rust`, pinned 0.2.x). A Cargo workspace; every crate under `crates/` is published on its own and wraps a popular Rust client crate instead of reimplementing the provider API. Web Push is the exception: it implements RFC 8291 and RFC 8292 on RustCrypto, for the reasons in the README.
 
 - `crates/laravel-telegram-channel` (`teloxide-core`)
 - `crates/laravel-discord-channel` (`serenity` or `twilight-http`)
