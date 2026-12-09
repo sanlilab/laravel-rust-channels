@@ -2,6 +2,14 @@
 
 Notable changes to `laravel-telegram-channel`. A `0.y.z` release bumps `y` for a breaking change and `z` otherwise.
 
+## 0.3.0 (Unreleased)
+
+### Breaking
+
+- Requires `laravel-rust` 0.3. An application on `laravel-rust` 0.2 stays on `laravel-telegram-channel` 0.2.
+
+No public item, message, route or variable changes.
+
 ## 0.2.0 (2026-12-06)
 
 ### Breaking
