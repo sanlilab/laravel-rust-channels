@@ -2,6 +2,16 @@
 
 Notable changes to `laravel-webpush-channel`. A `0.y.z` release bumps `y` for a breaking change and `z` otherwise.
 
+## 0.3.0 (Unreleased)
+
+### Breaking
+
+- Requires `laravel-rust` 0.3. An application on `laravel-rust` 0.2 stays on `laravel-webpush-channel` 0.2.
+
+### Security
+
+- Sends with the HTTP client's `redact_url`, so the framework's traces and debug logs no longer record a subscription's endpoint, only the push service's host.
+
 ## 0.2.0 (2026-12-06)
 
 ### Breaking

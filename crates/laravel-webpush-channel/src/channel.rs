@@ -31,9 +31,10 @@ impl WebPush {
     async fn send(subscription: Subscription, message: WebPushMessage) -> laravel::Result<()> {
         let request = PushRequest::new(laravel::config().section::<WebPushConfig>(), &subscription, &message)?;
 
-        // The endpoint is a capability URL, so the error keeps only what the HTTP client's error
-        // says about time, never the error itself, which names the URL...
+        // The endpoint is a capability URL. `redact_url` keeps its path out of the client's traces
+        // and debug logs, and the error keeps only whether the request timed out.
         let response = client::post(request.endpoint)
+            .redact_url()
             .headers(request.headers)
             .body(request.body, "application/octet-stream")
             .send()
