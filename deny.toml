@@ -4,7 +4,7 @@
 # Known vulnerabilities and unmaintained crates fail the gate. Ignore one only with its
 # RUSTSEC id and the reason it does not apply.
 ignore = [
-    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained, and gcp_auth and teloxide-core pull it in. The notice reports no known vulnerability. Drop this once they move off chrono." },
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained, and teloxide-core pulls it in. The notice reports no known vulnerability. Drop this once they move off chrono." },
 ]
 
 [licenses]
