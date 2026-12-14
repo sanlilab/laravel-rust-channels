@@ -2,13 +2,17 @@
 
 Notable changes to `laravel-discord-channel`. A `0.y.z` release bumps `y` for a breaking change and `z` otherwise.
 
-## 0.3.0 (Unreleased)
+## 0.3.0 (2026-12-14)
 
 ### Breaking
 
 - Requires `laravel-rust` 0.3. An application on `laravel-rust` 0.2 stays on `laravel-discord-channel` 0.2.
 
 No public item, message, route or variable changes.
+
+### Security
+
+- Requires `serde_json` 1.0.157, which fixes RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659.
 
 ## 0.2.0 (2026-12-06)
 

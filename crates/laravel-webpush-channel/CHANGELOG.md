@@ -2,7 +2,7 @@
 
 Notable changes to `laravel-webpush-channel`. A `0.y.z` release bumps `y` for a breaking change and `z` otherwise.
 
-## 0.3.0 (Unreleased)
+## 0.3.0 (2026-12-14)
 
 ### Breaking
 
@@ -10,6 +10,7 @@ Notable changes to `laravel-webpush-channel`. A `0.y.z` release bumps `y` for a 
 
 ### Security
 
+- Requires `serde_json` 1.0.157, which fixes RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659.
 - Sends with the HTTP client's `redact_url`, so the framework's traces and debug logs no longer record a subscription's endpoint, only the push service's host.
 
 ## 0.2.0 (2026-12-06)
