@@ -2,6 +2,14 @@
 
 Notable changes to `laravel-webpush-channel`. A `0.y.z` release bumps `y` for a breaking change and `z` otherwise.
 
+## 0.5.0 (2026-12-25)
+
+### Breaking
+
+- Requires `laravel-rust` 0.5. An application on `laravel-rust` 0.3 stays on `laravel-webpush-channel` 0.3. The version follows the framework's minor, so there is no 0.4.
+
+No public item, message, route or variable changes.
+
 ## 0.3.0 (2026-12-14)
 
 ### Breaking
